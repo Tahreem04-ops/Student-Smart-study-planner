@@ -1,7 +1,7 @@
 # Student Study Planner (MERN)
 
 A complete Student Study Planner built with **MongoDB, Express, React, Node.js**.
-
+Live Link: https://student-smart-study-planner.vercel.app/
 ## Features
 - JWT Authentication (Register / Login / Protected Routes)
 - Dashboard with quick stats
